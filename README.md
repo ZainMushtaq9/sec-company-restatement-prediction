@@ -16,6 +16,8 @@ Predicting whether a US public company will materially restate a past annual fil
 
 CV is 3-fold TimeSeriesSplit cross-validation on the training set only, for the best model (XGBoost): ROC-AUC folds 0.9577, 0.9460, 0.9391, mean 0.9476. Every model was scored on the same held-out test set (period-end 2023–2025, n = 20,787). The headline uses the standard 0.5 decision threshold; a threshold sweep on validation found 0.7 best (val accuracy 0.8741, test 0.8665) — the headline stays at 0.5 for consistency.
 
+Provenance note: the final notebook trains only XGBoost. The other three models' scores come from the model-selection run on the same splits; their Train values (0.8242, 0.8574, 0.8960) are from that run's execution log, since neither the notebook's selection table nor `results_summary.csv` carries a train column for them.
+
 ## Final prediction demo
 
 The best model predicts three different companies from the test set, in test order:
@@ -45,6 +47,8 @@ Correlation of the seven annual-table ratios — net margin and operating margin
 Top 15 features by XGBoost gain — filing-history features dominate; financial ratios contribute little:
 
 ![Top 15 feature importances (best model)](figures/fig02_feature_importance.png)
+
+Point-in-time caveat: the top features (`sig_rows`, `mean_competing`, `mean_distinct`) are computed from the signals table for the same company-year being predicted, so they may partly encode the outcome — see the flagged caveat in REPORT.md section 8 before treating 0.8627 as a point-in-time forecast.
 
 ## How to run
 
