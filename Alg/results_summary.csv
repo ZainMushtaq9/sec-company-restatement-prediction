@@ -1,0 +1,13 @@
+model,split,accuracy,precision,recall,f1,roc_auc,avg_precision,wilson_acc_lo,wilson_acc_hi,selected_by_validation,provenance
+Dummy-majority (test),test,0.6229,0.0,0.0,0.0,0.5,0.3771,,,no,computed in this notebook on the same train/val/test splits
+LogisticRegression-balanced (val),val,0.7607,0.5836,0.6866,0.6309,0.8044,0.6441,,,no,computed in this notebook on the same train/val/test splits
+LogisticRegression-balanced (test),test,0.7727,0.6792,0.753,0.7142,0.8325,0.7526,0.767,0.7784,no,computed in this notebook on the same train/val/test splits
+RandomForest (val),val,0.7519,0.5674,0.7028,0.6279,0.8184,0.6705,,,no,computed in this notebook on the same train/val/test splits
+RandomForest (test),test,0.7685,0.6664,0.7732,0.7158,0.8456,0.7821,0.7627,0.7742,no,computed in this notebook on the same train/val/test splits
+XGBoost (val),val,0.7672,0.593,0.6964,0.6406,0.8236,0.6789,,,yes,computed in this notebook on the same train/val/test splits
+XGBoost (test),test,0.7921,0.7211,0.7317,0.7264,0.85,0.7897,0.7865,0.7975,yes,computed in this notebook on the same train/val/test splits
+LightGBM (val),val,0.7611,0.5812,0.7089,0.6387,0.8247,0.6844,,,no,computed in this notebook on the same train/val/test splits
+LightGBM (test),test,0.7875,0.7097,0.7384,0.7238,0.8489,0.7884,0.7818,0.793,no,computed in this notebook on the same train/val/test splits
+rest_prev1-only rule (test),test,0.7953,0.7482,0.6891,0.7174,0.7744,0.6328,0.7898,0.8007,no,one-feature rule computed in this notebook on the test set (S9 cell)
+"S1 refit LightGBM (test, fit+selection)",test,0.7875,0.7097,0.7384,0.7238,0.8489,0.7884,,,yes,"S1 validation redesign: fit <=2018, selection 2019-2020, refit on fit+selection, evaluated once on the locked test set"
+"S1 strict-PIT XGBoost refit (test, fit+selection)",test,0.6792,0.5513,0.8025,0.6536,0.8031,0.7315,,,no,S1 strict-PIT-history arm: prior restatement counts only when its amendment was filed on or before the current period's original filing date; primary headline under the redesign
