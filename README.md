@@ -56,3 +56,9 @@ Point-in-time caveat: the top features (`sig_rows`, `mean_competing`, `mean_dist
 2. Python 3 with pandas, NumPy, matplotlib, seaborn, scikit-learn, XGBoost and LightGBM.
 3. The notebook reads the files from `data/` (its own folder), with a fallback that searches the standard input mount for the same filenames.
 4. Run all cells top to bottom. The quality-gate cell prints the test accuracy, ROC-AUC, CV scores and the verdict; the last cell prints the 3-sample prediction demo.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Sec Company Restatement Prediction](https://zainmushtaq9.github.io/projects/sec-company-restatement-prediction.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
